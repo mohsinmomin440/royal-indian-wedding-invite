@@ -1,10 +1,12 @@
+const assetUrl = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`
+
 export const WEDDING_DATA = {
   targetIso: '2027-02-14T20:00:00+05:30',
   opener: {
     heading: 'THE WEDDING',
     subheading: "You're invited",
     prompt: 'Tap to open',
-    artSrc: '/opener-art.webp',
+    artSrc: assetUrl('opener-art.webp'),
   },
   hero: {
     invocation: 'Together with their families',
@@ -39,7 +41,7 @@ export const WEDDING_DATA = {
   story: {
     heading: 'Our Story',
     photo: {
-      src: '/photos/1.webp',
+      src: assetUrl('photos/1.webp'),
       alt: 'The couple under a rose arbour',
       objectPosition: '49% 40%',
     },
@@ -50,19 +52,19 @@ export const WEDDING_DATA = {
     lead: 'Swipe through a few of our favourite memories',
     photos: [
       {
-        src: '/photos/1.webp',
+        src: assetUrl('photos/1.webp'),
         alt: 'Holding each other in a rose tunnel',
         caption: 'Forever begins',
         objectPosition: '49% 40%',
       },
       {
-        src: '/photos/2.webp',
+        src: assetUrl('photos/2.webp'),
         alt: 'A kiss beside a wall of red roses',
         caption: 'Among the roses',
         objectPosition: '28% 40%',
       },
       {
-        src: '/photos/3.webp',
+        src: assetUrl('photos/3.webp'),
         alt: 'Standing together on a garden path',
         caption: 'Side by side',
         objectPosition: '50% 42%',

@@ -29,7 +29,15 @@ function siteUrlMetaPlugin() {
   }
 }
 
+function resolveBasePath() {
+  const explicit = process.env.VITE_BASE_PATH?.trim()
+  if (!explicit) return '/'
+  const withLeading = explicit.startsWith('/') ? explicit : `/${explicit}`
+  return withLeading.endsWith('/') ? withLeading : `${withLeading}/`
+}
+
 // https://vite.dev/config/
 export default defineConfig({
+  base: resolveBasePath(),
   plugins: [react(), tailwindcss(), siteUrlMetaPlugin()],
 })

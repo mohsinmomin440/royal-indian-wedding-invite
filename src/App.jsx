@@ -153,7 +153,7 @@ export function App() {
     <>
       <SvgDefs />
 
-      <audio ref={audioRef} src="/music.wav" loop preload="none" />
+      <audio ref={audioRef} src={`${import.meta.env.BASE_URL}music.wav`} loop preload="none" />
 
       {doorState !== 'removed' && (
         <OpenerDoors
